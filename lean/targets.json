@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-134223-B76F-ErdosMaximalCoprimeSumSharpAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b4f9e7c982fb0dc653e4e3329104b077c23c8d1b63956e06279b6be0ff475739",
+      "source": {
+        "revision": "87a53c361c6eecfabcff05b5378323239a587218",
+        "path": "README.md",
+        "sha256": "cf5e625cb1b88d161c09f84edb0a6a0119ccc4c0e681f9ec3c39266ad20406a8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 116 (PDF p. 4), paragraph after the proof of Theorem 3 and before Theorem 4. The paragraph proposes the coefficient one half for almost all inputs. It omits the division by the input integer on the left. See Theorem 3 on p. 115 and equation (2) on p. 113 for the normalization. Erdős Problems 878 displays the restored formula in its additional text.",
+        "prior_credit": "Paul Erdős proposed the sharp coefficient in the paragraph after Theorem 3. The Erdős Problems catalog gives the fully normalized conjecture. Kenta Kitamura’s 2026 formalization proves the density-one limit. The project credits assistance from OpenAI Codex and ChatGPT Astra."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $\\mathcal{A}_n$ be the collection of sets $S$ of pairwise coprime integers $a$ with $2\\le a\\le n$ such that every prime divisor of each $a$ divides $n$. The empty set is allowed. Define\n\n$$\nF(n)=\\max_{S\\in\\mathcal{A}_n}\\sum_{a\\in S}a.\n$$\n\nA set $A$ of positive integers has natural density one if\n\n$$\n\\lim_{X\\to\\infty}\\frac{|A\\cap\\{1,\\ldots,X\\}|}{X}=1,\n$$\n\nwhere $X$ runs over the positive integers. Prove that there exists such a set $A$ with\n\n$$\n\\lim_{\\substack{n\\to\\infty\\\\n\\in A}}\\frac{F(n)}{n\\log\\log n}=\\frac{1}{2}.\n$$\n\nEquivalently, for every real $\\varepsilon>0$ there is an integer $N\\ge 3$ such that for all $n\\in A$ with $n\\ge N$,\n\n$$\n\\left|\\frac{F(n)}{n\\log\\log n}-\\frac{1}{2}\\right|<\\varepsilon.\n$$",
+          "title": "Sharp almost-everywhere asymptotic for the maximal coprime sum (Erdős problem 878)",
+          "value": "The target specifies the admissible summands, the positive-integer density-one set and the coefficient one half. It makes the normalization in the modern formulation of Erdős’s conjecture explicit."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $\\mathcal{A}_n$ 为满足以下条件的集合 $S$ 的全体。每个这样的集合由两两互素的整数 $a$ 组成，每项都满足 $2\\le a\\le n$，且每个 $a$ 的素因子都整除 $n$。允许取空集。定义\n\n$$\nF(n)=\\max_{S\\in\\mathcal{A}_n}\\sum_{a\\in S}a.\n$$\n\n若正整数集合 $A$ 满足\n\n$$\n\\lim_{X\\to\\infty}\\frac{|A\\cap\\{1,\\ldots,X\\}|}{X}=1,\n$$\n\n其中 $X$ 取遍正整数，则称该集合的自然密度为一。证明存在这样的集合 $A$，使得\n\n$$\n\\lim_{\\substack{n\\to\\infty\\\\n\\in A}}\\frac{F(n)}{n\\log\\log n}=\\frac{1}{2}.\n$$\n\n等价地，对每个实数 $\\varepsilon>0$，存在整数 $N\\ge 3$，使得对所有满足 $n\\in A$ 且 $n\\ge N$ 的整数，\n\n$$\n\\left|\\frac{F(n)}{n\\log\\log n}-\\frac{1}{2}\\right|<\\varepsilon.\n$$",
+          "title": "互素数最大和的几乎处处精确渐近式（埃尔德什问题 878）",
+          "value": "该目标明确了允许的求和项、正整数中的自然密度一集合和系数二分之一，并写明埃尔德什猜想在现代重述中采用的归一化。"
+        }
+      }
+    }
+  }
 }
